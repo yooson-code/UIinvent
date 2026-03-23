@@ -128,9 +128,6 @@
                 <Property name="font" type="java.awt.Font" editor="org.netbeans.beaninfo.editors.FontEditor">
                   <Font name="Poppins" size="24" style="0"/>
                 </Property>
-                <Property name="icon" type="javax.swing.Icon" editor="org.netbeans.modules.form.editors2.IconEditor">
-                  <Image iconType="2" name="/home/vesper/Downloads/people(1).png"/>
-                </Property>
                 <Property name="text" type="java.lang.String" value="User Login"/>
               </Properties>
             </Component>

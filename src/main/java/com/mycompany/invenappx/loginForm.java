@@ -49,7 +49,6 @@ public class loginForm extends javax.swing.JFrame {
         formMain.setBackground(new java.awt.Color(255, 255, 255));
 
         header.setFont(new java.awt.Font("Poppins", 0, 24)); // NOI18N
-        header.setIcon(new javax.swing.ImageIcon("/home/vesper/Downloads/people(1).png")); // NOI18N
         header.setText("User Login");
 
         userLabel.setText("Username");
